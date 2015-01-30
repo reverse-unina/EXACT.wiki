@@ -1,4 +1,4 @@
-# EXACT - How To trust the VBA project Object Model
+# EXACT - How to Trust access to the VBA project Object Model
 
 To Trust the VBA Project Object Model follow these steps:
 * Open Excel
