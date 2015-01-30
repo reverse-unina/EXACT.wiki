@@ -14,4 +14,4 @@ In order to install EXACT you should:
 * Run the setup.exe file
 * Let Download the needed requirements
 * At the End of the procedure you should Trust the access to the VBA project Object Model
-  *  (if you don't know how to do it )
+  *  (if you don't know how to do it [_**click here**_](https://github.com/reverse-unina/EXACT/wiki/Trust-VBA-project-Object-Model))
